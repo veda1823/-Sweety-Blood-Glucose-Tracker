@@ -86,8 +86,8 @@ docker-compose up --build
 
 #### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/sweety-tracker.git
-cd sugar
+git clone https://github.com/veda1823/-Sweety-Blood-Glucose-Tracker.git
+cd -Sweety-Blood-Glucose-Tracker
 ```
 
 #### 2. Install Dependencies
